@@ -1,0 +1,1 @@
+![https://raw.githubusercontent.com/Thinkful-Ed/starter-pete-thinkful-portfolio/main/images/abstract-red.png](https://raw.githubusercontent.com/Thinkful-Ed/starter-pete-thinkful-portfolio/main/images/abstract-red.png)Welcome to the codingninja wiki!
